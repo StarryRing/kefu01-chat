@@ -21,9 +21,9 @@ migrations_dir = "migrations"
 # bucket_name = "kefu01-files"
 
 [vars]
-SHOP_NAME = "在线客服"
-AGENT_NAME = "客服"
-WELCOME_MESSAGE = "您好！欢迎光临，请问有什么可以帮您？"
+SHOP_NAME = "DCC Shop - 在线客服"
+AGENT_NAME = "DCC客服"
+WELCOME_MESSAGE = "您好！欢迎来到DCC Shop 在线客服站，请问有什么可以帮您？"
 MAX_IMAGE_MB = "5"
 RECALL_WINDOW_SEC = "120"
 
