@@ -12,7 +12,7 @@ binding = "ASSETS"
 [[d1_databases]]
 binding = "DB"
 database_name = "kefu01_db"
-database_id = "fb1b57cc-5b47-4439-8ca6-3ca068abb346"
+database_id = "e2096a01-cb6e-467c-9139-e2da33f35555"
 migrations_dir = "migrations"
 
 # 可选：如果以后想用 R2 存图片，取消下面三行注释即可（代码会自动优先用 R2）
